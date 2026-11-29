@@ -10,7 +10,7 @@ Automatically generated overview of all technologies I've worked with on GitHub.
 ### 🟦 Go
 
 ```text
-████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 33.1%
+████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 33.0%
 ```
 
 **Used in 1 repository**
@@ -25,10 +25,10 @@ Automatically generated overview of all technologies I've worked with on GitHub.
 ### 🟨 JavaScript
 
 ```text
-████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 16.2%
+████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 16.3%
 ```
 
-**Used in 45 repositories**
+**Used in 46 repositories**
 
 </div>
 
@@ -40,7 +40,7 @@ Automatically generated overview of all technologies I've worked with on GitHub.
 ### ⚪ Svelte
 
 ```text
-███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 15.4%
+███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 15.3%
 ```
 
 **Used in 1 repository**
@@ -55,7 +55,7 @@ Automatically generated overview of all technologies I've worked with on GitHub.
 ### 🟪 PHP
 
 ```text
-█████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 10.4%
+█████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 10.3%
 ```
 
 **Used in 3 repositories**
@@ -70,7 +70,7 @@ Automatically generated overview of all technologies I've worked with on GitHub.
 ### 🟦 Python
 
 ```text
-███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 7.0%
+███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 6.9%
 ```
 
 **Used in 6 repositories**
@@ -115,10 +115,10 @@ Automatically generated overview of all technologies I've worked with on GitHub.
 ### 🟧 HTML
 
 ```text
-█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 2.3%
+█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 2.4%
 ```
 
-**Used in 32 repositories**
+**Used in 33 repositories**
 
 </div>
 
@@ -130,10 +130,10 @@ Automatically generated overview of all technologies I've worked with on GitHub.
 ### 🟪 CSS
 
 ```text
-█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 2.1%
+█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 2.2%
 ```
 
-**Used in 43 repositories**
+**Used in 44 repositories**
 
 </div>
 
@@ -337,9 +337,9 @@ Automatically generated overview of all technologies I've worked with on GitHub.
 
 ## 📈 Statistics
 
-- **Total repositories:** 155
+- **Total repositories:** 156
 - **Unique technologies:** 22
-- **Last updated:** November 22, 2026 at 05:35 UTC
+- **Last updated:** November 29, 2026 at 06:06 UTC
 
 ---
 
