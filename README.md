@@ -10,7 +10,7 @@ Automatically generated overview of all technologies I've worked with on GitHub.
 ### 🟦 Go
 
 ```text
-████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 33.0%
+████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 32.9%
 ```
 
 **Used in 1 repository**
@@ -25,7 +25,7 @@ Automatically generated overview of all technologies I've worked with on GitHub.
 ### 🟨 JavaScript
 
 ```text
-████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 16.3%
+████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 16.4%
 ```
 
 **Used in 46 repositories**
@@ -73,7 +73,7 @@ Automatically generated overview of all technologies I've worked with on GitHub.
 ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 6.9%
 ```
 
-**Used in 6 repositories**
+**Used in 7 repositories**
 
 </div>
 
@@ -115,7 +115,7 @@ Automatically generated overview of all technologies I've worked with on GitHub.
 ### 🟧 HTML
 
 ```text
-█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 2.4%
+█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 2.6%
 ```
 
 **Used in 33 repositories**
@@ -130,7 +130,7 @@ Automatically generated overview of all technologies I've worked with on GitHub.
 ### 🟪 CSS
 
 ```text
-█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 2.2%
+█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 2.3%
 ```
 
 **Used in 44 repositories**
@@ -148,7 +148,7 @@ Automatically generated overview of all technologies I've worked with on GitHub.
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1.2%
 ```
 
-**Used in 7 repositories**
+**Used in 8 repositories**
 
 </div>
 
@@ -337,9 +337,9 @@ Automatically generated overview of all technologies I've worked with on GitHub.
 
 ## 📈 Statistics
 
-- **Total repositories:** 156
+- **Total repositories:** 160
 - **Unique technologies:** 22
-- **Last updated:** November 29, 2026 at 06:06 UTC
+- **Last updated:** December 06, 2026 at 06:19 UTC
 
 ---
 
